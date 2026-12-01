@@ -1,30 +1,28 @@
-<div align="center">
-# Hi, I'm Sarthak 👋
- 
-**CS (Data Science) @ RV College of Engineering, Bengaluru**<br>
-Full-stack · IoT & embedded · Applied ML
- 
-[LinkedIn](https://www.linkedin.com/in/sarthak-chavare)
- 
-</div>
----
- 
+<p align="center">
+  <img src="./pixel-header.svg" alt="Sarthak - CS (Data Science) @ RVCE" width="100%">
+  <br>
+  <a href="https://www.linkedin.com/in/sarthak-chavare">LinkedIn</a>
+</p>
+
 ### 🔨 What I build
- 
-- **[ByteForge](https://github.com/YOUR_USERNAME/byteforge)**: an algorithm visualizer (FastAPI + Next.js)
-- **[KAVACH](https://github.com/YOUR_USERNAME/kavach)**: a wearable IoT patient monitor (ESP32-S3, LoRa, AES-128, MQTT, Firebase, React dashboard)
-- **In progress:** an agentic AI assistant for research-paper analysis and literature reviews (LangGraph, ChromaDB, local LLM)
+
+- **Automated YouTube channel**: a content pipeline running on a local AI stack (Ollama, Chatterbox TTS, n8n in Docker)
+- **Literature-review AI** *(in progress)*: an agentic assistant that analyses research papers and helps write literature reviews (LangGraph, ChromaDB, local LLM)
+- **Portfolio website** *(in progress)*: my personal site
+
 ### 🧰 Stack
- 
-`Java` `Next.js` `React` `Node.js` `FastAPI` `Firebase` `ESP32` `MQTT` `LoRa` `Docker`
- 
+
+`Java` `React` `Next.js` `Node.js` `FastAPI` `Firebase` `Docker` `n8n` `Ollama` `LangGraph` `ChromaDB` `ESP32` `MQTT` `LoRa`
+
 ### 🏙️ My contributions in 3D
- 
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/main/profile-3d-contrib/profile-night-rainbow.svg">
-  <img alt="3D contribution calendar" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/main/profile-3d-contrib/profile-green-animate.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SARTHAK-CHAVARE/SARTHAK-CHAVARE/main/profile-3d-contrib/profile-night-rainbow.svg">
+  <img alt="3D contribution calendar" src="https://raw.githubusercontent.com/SARTHAK-CHAVARE/SARTHAK-CHAVARE/main/profile-3d-contrib/profile-green-animate.svg">
 </picture>
+
 ### 🌍 My GitWorld
- 
-<img alt="Pixel-art world built from my contributions" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/main/dist/gitworld.svg" width="100%">
- 
+
+<img alt="Pixel-art world built from my contributions" src="https://raw.githubusercontent.com/SARTHAK-CHAVARE/SARTHAK-CHAVARE/main/dist/gitworld.svg" width="100%">
+
+<p align="center"><img src="./pixel-footer.svg" alt="Thanks for visiting!" width="100%"></p>
